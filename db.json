@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "johndoe@gmail.com"
+    },
+    {
+      "id": "2",
+      "email": "alex@gmail.com"
+    }
+  ],
+  "package": [
+    {
+      "id": "1",
+      "data": "Xtra Combo Mini 1 GB",
+      "price": 10000
+    },
+    {
+      "id": "2",
+      "data": "Xtra Combo Mini 2 GB",
+      "price": 14000
+    },
+    {
+      "id": "3",
+      "data": "Xtra Combo Lite 8 GB",
+      "price": 25000
+    },
+    {
+      "id": "4",
+      "data": "Xtra Combo Lite 12 GB",
+      "price": 32000
+    },
+    {
+      "id": "5",
+      "data": "Xtra Hotrod 30 GB",
+      "price": 45000
+    },
+    {
+      "id": "6",
+      "data": "Xtra Hotrod 50 GB",
+      "price": 60000
+    }
+  ],
+  "payment": [
+    {
+      "id": "1",
+      "bank": "BNI",
+      "adminFee": 1500
+    },
+    {
+      "id": "2",
+      "bank": "BCA",
+      "adminFee": 1300
+    },
+    {
+      "id": "3",
+      "bank": "BRI",
+      "adminFee": 1200
+    },
+    {
+      "id": "4",
+      "bank": "Shopeepay",
+      "adminFee": 500
+    },
+    {
+      "id": "5",
+      "bank": "Gopay",
+      "adminFee": 0
+    },
+    {
+      "id": "6",
+      "bank": "OVO",
+      "adminFee": 500
+    }
+  ]
+}
